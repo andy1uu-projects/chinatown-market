@@ -15,7 +15,6 @@ const NavBar = () => {
         controls.start({
           width: window.innerWidth - 32,
           height: window.innerHeight - 32,
-          paddingTop: 100,
           opacity: 1,
           transition: { duration: 0.7, ease: "easeIn" },
         });
@@ -23,13 +22,22 @@ const NavBar = () => {
         controls.start({
           width: 80,
           height: 80,
-          paddingTop: 0,
-          opacity: 0,
           transition: { duration: 0.7, ease: "easeOut", delay: 0.3 },
         });
       }
     }
   }, [open, controls]);
+
+  useEffect(() => {
+    const handleResize = () => {
+      setOpen(false);
+    };
+
+    handleResize();
+
+    window.addEventListener("resize", handleResize);
+    return () => window.removeEventListener("resize", handleResize);
+  }, []);
 
   const navBarLinks = [
     {
@@ -68,10 +76,10 @@ const NavBar = () => {
         />
       </div>
       <motion.div
-        className="NavBar-mobileMenu bg-primary fixed top-0 right-0 z-10 m-4 rounded-xl p-4 lg:hidden"
+        className="NavBar-mobileMenu bg-primary fixed top-0 right-0 z-10 m-4 rounded-xl opacity-0 lg:hidden"
         animate={controls}>
         <motion.div
-          className="my-auto hidden flex-col gap-8"
+          className="my-auto hidden flex-col"
           animate={open ? "open" : "closed"}
           variants={{
             open: {
@@ -85,14 +93,18 @@ const NavBar = () => {
               transition: { duration: 0.3, ease: "easeOut" },
             },
           }}>
-          {navBarLinks.map((navBarLink) => (
-            <NavBarLink
-              key={navBarLink.keyProp}
-              label={navBarLink.label}
-              link={navBarLink.link}
-            />
-          ))}
-          <ThemeSwitcher />
+          <div className="h-30">
+            <ThemeSwitcher className="hover:bg-secondary text-light rounded-xl p-5 text-4xl" />
+          </div>
+          <div className="flex flex-col gap-8 px-4">
+            {navBarLinks.map((navBarLink) => (
+              <NavBarLink
+                key={navBarLink.keyProp}
+                label={navBarLink.label}
+                link={navBarLink.link}
+              />
+            ))}
+          </div>
         </motion.div>
       </motion.div>
       <motion.div className="NavBar-desktopMenu hidden gap-8 lg:flex">
@@ -103,6 +115,7 @@ const NavBar = () => {
             link={navBarLink.link}
           />
         ))}
+        <ThemeSwitcher className="hover:bg-secondary dark:text-light bg-primary rounded-full p-2 text-3xl" />
       </motion.div>
     </>
   );

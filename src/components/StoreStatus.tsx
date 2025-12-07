@@ -70,7 +70,7 @@ const StoreStatus = ({
     <div
       className={`${mainClassName} flex items-center justify-center gap-2 text-center`}>
       <div
-        className={`text-light flex w-fit rounded-full px-2 py-1 font-semibold ${isStoreOpen ? "bg-open" : "bg-primary"}`}>
+        className={`text-light flex w-fit rounded-full px-2 py-1 font-semibold ${isStoreOpen ? "bg-open" : "bg-secondary"}`}>
         {isStoreOpen ? "Open Now" : "Closed Now"}
       </div>{" "}
       {isStoreOpen

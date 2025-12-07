@@ -1,0 +1,22 @@
+export type StoreInfo = {
+  name: string;
+  description: string;
+  address: string;
+  phone: string;
+  url: string;
+  image: string;
+  keywords: string[];
+  hours: Record<string, string>;
+  categories: string[];
+  geo: { lat: number; lng: number };
+  paymentOptions: string[];
+  languagesSpoken: string[];
+  socialLinks: Record<string, string>;
+  email: string;
+  deliveryOptions: string[];
+  logo: string;
+  gallery: string[];
+  structuredDataType: string;
+  priceRange: string;
+  //reviews: { rating: number; text: string; author: string }[];
+};

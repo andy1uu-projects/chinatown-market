@@ -1,6 +1,7 @@
 "use client";
 
 import StoreStatus from "@/components/StoreStatus";
+//import { StoreInfo } from "@/types/StoreInfo";
 import getTimeAsStr from "@/utils/getTimeAsStr";
 import React from "react";
 import { FaLocationDot, FaPhone } from "react-icons/fa6";
@@ -59,23 +60,89 @@ const Home = () => {
   ];
 
   const storeServices = [
+    // Language & Accessibility
+    "Chinese speaking staff",
+    "Accessibility entrance",
+
+    // Shopping & Ordering
     "In-store shopping",
     "In-store pickup",
     "Phone orders",
+
+    // Payment & Checkout
+    "Accepts Contactless Payments",
+    //"EBT/SNAP acceptance",
+
+    // Customer Support
+    //"Product returns & exchanges",
   ];
 
   const today = new Date().getDay();
 
+  /*   const storeInfo: StoreInfo = {
+    name: "Chinatown Market",
+    description:
+      "Chinatown Market is a family owned small shop right in the heart of " +
+      "Washington, DC's Chinatown. We work hard every day to provide a " +
+      "convenient place to purchase snacks, drinks, household items, and much " +
+      "more. We started this business to give good quality at fair prices, and " +
+      "we always try to treat customers like family. Whether you need everyday " +
+      "items or a quick Asian snack, our store is happy to welcome you.",
+    address: "521 H St NW, Washington DC 20001",
+    phone: "(202) 842-0130",
+    url: "https://chinatown-market.vercel.app/",
+    image: "/og-image.png",
+    keywords: [
+      "Asian grocery",
+      "Chinatown DC",
+      "family-owned store",
+      "local market",
+      "snacks and produce",
+    ],
+    hours: {
+      monday: "10:00 AM - 8:00 PM",
+      tuesday: "10:00 AM - 8:00 PM",
+      wednesday: "10:00 AM - 8:00 PM",
+      thursday: "10:00 AM - 8:00 PM",
+      friday: "10:00 AM - 9:00 PM",
+      saturday: "10:00 AM - 9:00 PM",
+      sunday: "11:00 AM - 6:00 PM",
+    },
+    categories: ["Grocery", "Asian Market", "Family-owned"],
+    geo: { lat: 38.899, lng: -77.021 },
+    paymentOptions: ["Cash", "Credit Card", "Contactless"],
+    languagesSpoken: ["English", "Mandarin", "Cantonese"],
+    socialLinks: {
+      facebook: "https://facebook.com/chinatownmarket",
+      instagram: "https://instagram.com/chinatownmarket",
+      yelp: "https://yelp.com/biz/chinatown-market-dc",
+    },
+    email: "info@chinatownmarket.example.com",
+    deliveryOptions: ["In-store pickup", "Local delivery"],
+    logo: "/logo.png",
+    gallery: ["/storefront.jpg", "/aisle.jpg", "/products.jpg"],
+    structuredDataType: "Store",
+    reviews: [
+      { rating: 5, text: "Great selection of snacks!", author: "Jane Doe" },
+      {
+        rating: 4,
+        text: "Friendly staff and clean store.",
+        author: "John Smith",
+      },
+    ],
+    priceRange: "$$",
+  }; */
+
   return (
-    <section className="Homepage flex grow lg:mx-auto lg:w-4/5 xl:w-3/5">
-      <div className="Homepage-container flex h-fit w-full flex-wrap text-lg">
+    <section className="Homepage flex grow lg:mx-auto lg:w-4/5 2xl:w-7/10">
+      <div className="Homepage-container l:text-2xl flex h-fit w-full flex-wrap text-lg lg:text-xl">
         <div className="Homepage-imageContainer order-1 w-full p-4 md:order-2 md:w-1/3">
           <img
             className="Homepage-image aspect-square w-full rounded-4xl"
-            src="temp.jpeg"
+            src="chinatown-market.jpeg"
           />
         </div>
-        <div className="Homepage-informationContainer order-2 flex w-full flex-col items-center justify-center gap-4 p-4 md:order-1 md:w-2/3">
+        <div className="Homepage-informationContainer order-2 flex w-full flex-col items-center justify-center gap-4 p-4 md:order-1 md:w-2/3 lg:gap-6">
           <h1 className="Homepage-title text-primary text-center text-5xl font-bold">
             Chinatown Market
           </h1>
@@ -89,7 +156,7 @@ const Home = () => {
             target="_blank"
             rel="noopener noreferrer">
             <FaLocationDot size={32} className="text-primary mr-2" />
-            <address className="text-xl not-italic">
+            <address className="not-italic">
               521 H St NW, Washington DC 20001
             </address>
           </a>
@@ -99,7 +166,7 @@ const Home = () => {
             target="_blank"
             rel="noopener noreferrer">
             <FaPhone size={32} className="text-primary mr-2" />
-            <p className="text-xl text-blue-600 underline">(202) 842-0130</p>
+            <p className="text-blue-600 underline">(202) 842-0130</p>
           </a>
           <div className="Homepage-buttons text-light flex h-15 w-full items-center text-xs font-semibold md:text-lg lg:text-xl">
             <a
@@ -154,8 +221,7 @@ const Home = () => {
           <h3 className="Homepage-text text-2xl font-semibold">
             Store Services
           </h3>
-          <div className="aspect-square w-full overflow-auto">
-            {" "}
+          <div className="aspect-video w-full overflow-auto sm:aspect-square md:aspect-video 2xl:aspect-square">
             <ul className="flex w-full list-disc flex-wrap pl-6">
               {storeServices.map((service, index) => (
                 <li key={index} className="w-full md:w-1/2 md:pr-6">
@@ -176,7 +242,7 @@ const Home = () => {
             referrerPolicy="no-referrer-when-downgrade"
           />
         </div>
-        <div className="Homepage-about order-6 flex h-fit w-full flex-col gap-4 p-4 md:w-1/2 xl:w-2/3">
+        <div className="Homepage-about order-6 flex h-fit w-full flex-col gap-4 p-4 md:w-1/2 xl:w-2/3 2xl:hidden">
           <h3 className="Homepage-text text-2xl font-semibold">About Us</h3>
           <p className="">
             Chinatown Market is a family owned small shop right in the heart of
