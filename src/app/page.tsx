@@ -75,7 +75,7 @@ const Home = () => {
             src="temp.jpeg"
           />
         </div>
-        <div className="Homepage-informationContainer order-2 flex h-fit w-full flex-col items-center justify-center gap-4 p-4 md:order-1 md:w-2/3">
+        <div className="Homepage-informationContainer order-2 flex w-full flex-col items-center justify-center gap-4 p-4 md:order-1 md:w-2/3">
           <h1 className="Homepage-title text-primary text-center text-5xl font-bold">
             Chinatown Market
           </h1>
