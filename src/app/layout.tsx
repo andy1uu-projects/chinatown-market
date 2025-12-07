@@ -12,6 +12,7 @@ import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 
 import "./globals.css";
+import Head from "next/head";
 
 const rubik = Rubik({ subsets: ["latin"], display: "swap" });
 
@@ -27,6 +28,9 @@ const RootLayout = ({
   children: React.ReactNode;
 }>) => (
   <html lang="en" className="light" style={{ colorScheme: "light" }}>
+    <Head>
+      <meta name="google-site-verification" content="UPQlVeObStI_CrxaF31bnUky0jG7liuPRNptih6nAiU" />
+    </Head>
     <body className={rubik.className}>
       <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
         <main className="flex min-h-screen w-full overflow-x-hidden overflow-y-auto">
