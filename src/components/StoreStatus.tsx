@@ -27,8 +27,6 @@ const StoreStatus = ({
 
   useEffect(() => {
     const checkStoreStatus = () => {
-      console.log("Checking store status...");
-
       const currentTime = new Date();
       const today = currentTime.getDay();
       const currentTimeInMinutes =
