@@ -103,7 +103,7 @@ const Home = () => {
               <div
                 key={day}
                 className={`Homepage-storeHour flex w-full justify-between ${new Date().getDay() === day ? "text-primary font-semibold" : ""}`}>
-                <p className="">{label}</p>
+                <p className="capitalize">{label}</p>
                 <p className="">
                   {closed
                     ? "Closed"
