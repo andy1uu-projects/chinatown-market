@@ -1,0 +1,13 @@
+# *
+User-agent: *
+Allow: /
+
+# *
+User-agent: *
+
+# Host
+Host: https://chinatown-market.vercel.app
+
+# Sitemaps
+Sitemap: https://chinatown-market.vercel.app/sitemap.xml
+Sitemap: https://chinatown-market.vercel.app/sitemap-0.xml

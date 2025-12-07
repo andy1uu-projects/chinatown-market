@@ -1,9 +1,8 @@
-import type { IConfig } from "next-sitemap";
-
-const config: IConfig = {
+/** @type {import('next-sitemap').IConfig} */
+module.exports = {
     siteUrl: process.env.SITE_URL || "https://chinatown-market.vercel.app",
     generateRobotsTxt: true, // will also create robots.txt
-    sitemapSize: 7000,
+    sitemapSize: 7000,       // split if you have many pages
     changefreq: "weekly",
     priority: 0.7,
     exclude: [], // optional: exclude routes
@@ -17,5 +16,3 @@ const config: IConfig = {
         ],
     },
 };
-
-export default config;
