@@ -1,23 +1,23 @@
-import HoursByDay from "@/types/HoursByDay";
+import StoreHours from "@/types/StoreHours";
 import getTimeAsStr from "@/utils/getTimeAsStr";
 import React, { useState, useEffect } from "react";
 
 const StoreStatus = ({
   mainClassName,
-  hoursByDay,
+  storeHours,
 }: {
   mainClassName: string;
-  hoursByDay: HoursByDay[];
+  storeHours: StoreHours[];
 }) => {
   const [isStoreOpen, setIsStoreOpen] = useState<boolean>(false);
-  const [todayHours, setTodayHours] = useState<HoursByDay | undefined>({
+  const [todayHours, setTodayHours] = useState<StoreHours | undefined>({
     day: 0,
     label: "Sunday",
     openingTime: { hour: 0, minute: 0 },
     closingTime: { hour: 0, minute: 0 },
     closed: false,
   });
-  const [tomorrowHours, setTomorrowHours] = useState<HoursByDay | undefined>({
+  const [tomorrowHours, setTomorrowHours] = useState<StoreHours | undefined>({
     day: 0,
     label: "Sunday",
     openingTime: { hour: 0, minute: 0 },
@@ -32,12 +32,12 @@ const StoreStatus = ({
       const currentTimeInMinutes =
         currentTime.getHours() * 60 + currentTime.getMinutes();
 
-      const todayStoreHours = hoursByDay.find(
+      const todayStoreHours = storeHours.find(
         (currentHoursByDay) => currentHoursByDay.day === today,
       );
-      const tomorrowStoreHours = hoursByDay.find(
+      const tomorrowStoreHours = storeHours.find(
         (currentHoursByDay) =>
-          currentHoursByDay.day === (today + 1) % hoursByDay.length,
+          currentHoursByDay.day === (today + 1) % storeHours.length,
       );
 
       setTodayHours(todayStoreHours);
@@ -65,14 +65,14 @@ const StoreStatus = ({
     const intervalId = setInterval(checkStoreStatus, 60000);
 
     return () => clearInterval(intervalId);
-  }, [hoursByDay]);
+  }, [storeHours]);
   return (
     <div
       className={`${mainClassName} flex items-center justify-center gap-2 text-center`}>
       <div
         className={`text-light flex w-fit rounded-full px-2 py-1 font-semibold ${isStoreOpen ? "bg-open" : "bg-secondary"}`}>
         {isStoreOpen ? "Open Now" : "Closed Now"}
-      </div>{" "}
+      </div>
       {isStoreOpen
         ? "Closes At " + getTimeAsStr(todayHours.closingTime)
         : "Opens at " + getTimeAsStr(tomorrowHours.openingTime)}
