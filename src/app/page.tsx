@@ -3,10 +3,9 @@
 import React from "react";
 
 import { storeInfo } from "@/types/StoreInfo";
-import getTimeAsStr from "@/utils/getTimeAsStr";
-import StoreStatus from "@/components/StoreStatus";
+import { getTimeAsStr } from "@/utils/getTimeAsStr";
 import { storeHours } from "@/types/StoreHours";
-
+import StoreStatus from "@/components/StoreStatus";
 import { FaLocationDot, FaPhone } from "react-icons/fa6";
 
 const Home = () => {
@@ -42,7 +41,7 @@ const Home = () => {
         </div>
         <div className="Homepage-informationContainer order-2 flex w-full flex-col items-center justify-center gap-4 p-4 md:order-1 md:w-2/3 lg:gap-6">
           <h1 className="Homepage-title text-primary text-center text-5xl font-bold">
-            {storeInfo.name}
+            {storeInfo.title}
           </h1>
           <StoreStatus
             mainClassName="Homepage-storeStatus"
@@ -103,7 +102,7 @@ const Home = () => {
               <div
                 key={day}
                 className={`Homepage-storeHour flex w-full justify-between ${new Date().getDay() === day ? "text-primary font-semibold" : ""}`}>
-                <p className="capitalize">{label}</p>
+                <p className="">{label}</p>
                 <p className="">
                   {closed
                     ? "Closed"

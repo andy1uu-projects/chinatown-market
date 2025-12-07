@@ -1,6 +1,10 @@
-import { getStoreHoursMetadata } from "./StoreHours";
+import { StoreHours, storeHours } from "./StoreHours";
 
-type StoreInfo = {
+type GeoLocation = { latitude: number; longitude: number };
+
+type SocialLink = { label: string; url: string };
+
+export type StoreInfo = {
   title: string;
   description: string;
   address: string;
@@ -8,14 +12,14 @@ type StoreInfo = {
   url: string;
   image: string;
   keywords: string[];
-  hours: Record<string, string>;
+  hours: StoreHours[];
   categories: string[];
-  geo: { lat: number; lng: number };
+  geolocation: GeoLocation;
   paymentOptions: string[];
   languagesSpoken: string[];
-  socialLinks: Record<string, string>;
-  email: string;
-  deliveryOptions: string[];
+  socialLinks: SocialLink[];
+  //email: string;
+  //deliveryOptions: string[];
   logo: string;
   gallery: string[];
   structuredDataType: string;
@@ -34,8 +38,8 @@ export const storeInfo: StoreInfo = {
     "items or a quick Asian snack, our store is happy to welcome you.",
   address: "521 H St NW, Washington DC 20001",
   phone: "(202) 842-0130",
-  url: "https://chinatown-market.vercel.app/",
-  image: "/storefront.jpg",
+  url: "https://chinatownmarket.vercel.app/",
+  image: "storefront.jpg",
   keywords: [
     "Asian Grocery Store",
     "Chinatown DC",
@@ -43,20 +47,31 @@ export const storeInfo: StoreInfo = {
     "Local Market",
     "Asian Snacks",
   ],
-  hours: getStoreHoursMetadata(),
-  categories: ["Grocery", "Asian Market", "Family-owned"],
-  geo: { lat: 38.899, lng: -77.021 },
-  paymentOptions: ["Cash", "Credit Card", "Contactless"],
+  hours: storeHours,
+  categories: [
+    "Grocery",
+    "Asian Market",
+    "Family-owned",
+    "International Snacks",
+    "Beverages",
+    "Fresh Produce",
+    "Household Essentials",
+  ],
+  geolocation: { latitude: 38.899, longitude: -77.021 },
+  paymentOptions: ["Cash", "Credit Card", "Mobile Payment"],
   languagesSpoken: ["English", "Mandarin", "Cantonese"],
-  socialLinks: {
-    facebook: "https://facebook.com/chinatownmarket",
-    instagram: "https://instagram.com/chinatownmarket",
-    yelp: "https://yelp.com/biz/chinatown-market-dc",
-  },
-  email: "",
-  deliveryOptions: ["In-store pickup"],
-  logo: "/storefront.jpg",
-  gallery: ["/storefront.jpg"],
+  socialLinks: [
+    {
+      label: "Yelp",
+      url: "https://www.yelp.com/biz/chinatown-market-washington",
+    },
+    {
+      label: "DowntownDC",
+      url: "https://www.downtowndc.org/explore/places/chinatown-market/",
+    },
+  ],
+  logo: "favicon.ico",
+  gallery: ["storefront.jpg"],
   structuredDataType: "Store",
   priceRange: "$",
 };

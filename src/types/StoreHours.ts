@@ -1,7 +1,7 @@
 import Time from "./Time";
 import WeekDay from "./WeekDay";
 
-type StoreHours = {
+export type StoreHours = {
   day: WeekDay;
   label: string;
   openingTime: Time;
@@ -12,53 +12,51 @@ type StoreHours = {
 export const storeHours: StoreHours[] = [
   {
     day: 0,
-    label: "sunday",
+    label: "Sunday",
     openingTime: { hour: 11, minute: 0 },
     closingTime: { hour: 21, minute: 0 },
     closed: false,
   },
   {
     day: 1,
-    label: "monday",
+    label: "Monday",
     openingTime: { hour: 11, minute: 0 },
     closingTime: { hour: 21, minute: 0 },
     closed: false,
   },
   {
     day: 2,
-    label: "tuesday",
+    label: "Tuesday",
     openingTime: { hour: 11, minute: 0 },
     closingTime: { hour: 21, minute: 0 },
     closed: false,
   },
   {
     day: 3,
-    label: "wednesday",
+    label: "Wednesday",
     openingTime: { hour: 11, minute: 0 },
     closingTime: { hour: 21, minute: 0 },
     closed: false,
   },
   {
     day: 4,
-    label: "thursday",
+    label: "Thursday",
     openingTime: { hour: 11, minute: 0 },
     closingTime: { hour: 21, minute: 0 },
     closed: false,
   },
   {
     day: 5,
-    label: "friday",
+    label: "Friday",
     openingTime: { hour: 11, minute: 0 },
     closingTime: { hour: 21, minute: 0 },
     closed: false,
   },
   {
     day: 6,
-    label: "saturday",
+    label: "Saturday",
     openingTime: { hour: 11, minute: 0 },
     closingTime: { hour: 21, minute: 0 },
     closed: false,
   },
 ];
-
-export const getStoreHoursMetadata = () => {};

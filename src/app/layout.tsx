@@ -1,18 +1,18 @@
 import React from "react";
 
-import type { Metadata } from "next";
+import { Metadata } from "next";
+import { ThemeProvider } from "next-themes";
 
 import { Rubik } from "next/font/google";
+import { storeInfo } from "@/types/StoreInfo";
+import { Analytics } from "@vercel/analytics/next";
+import StoreSchema from "@/components/StoreSchema";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 
-import { ThemeProvider } from "next-themes";
-import { Analytics } from "@vercel/analytics/next";
-import { SpeedInsights } from "@vercel/speed-insights/next";
-
 import "./globals.css";
-import { storeInfo } from "@/types/StoreInfo";
 
 const rubik = Rubik({ subsets: ["latin"], display: "swap" });
 
@@ -66,7 +66,8 @@ const RootLayout = ({
 }: Readonly<{
   children: React.ReactNode;
 }>) => (
-  <html lang="en" className="light" style={{ colorScheme: "light" }}>
+  <html lang="en" className="light dark" style={{ colorScheme: "light" }}>
+    <StoreSchema storeInfo={storeInfo} />
     <body className={rubik.className}>
       <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
         <main className="bg-light dark:bg-dark text-dark dark:text-light flex min-h-screen w-full overflow-x-hidden overflow-y-auto">

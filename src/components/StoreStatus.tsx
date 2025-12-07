@@ -1,6 +1,7 @@
-import StoreHours from "@/types/StoreHours";
-import getTimeAsStr from "@/utils/getTimeAsStr";
-import React, { useState, useEffect } from "react";
+import React, { useEffect, useState } from "react";
+
+import { StoreHours } from "@/types/StoreHours";
+import { getTimeAsStr } from "@/utils/getTimeAsStr";
 
 const StoreStatus = ({
   mainClassName,

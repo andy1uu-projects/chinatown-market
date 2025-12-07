@@ -1,8 +1,11 @@
 "use client";
 
-import { FaSun, FaMoon } from "react-icons/fa6";
-import React, { useState, useEffect } from "react";
+import React, { useEffect, useState } from "react";
+
 import { useTheme } from "next-themes";
+
+import { FaMoon, FaSun } from "react-icons/fa6";
+
 import ProgressIndicator from "./ProgressIndicator";
 
 const ThemeSwitcher = ({ className }: { className: string }) => {
