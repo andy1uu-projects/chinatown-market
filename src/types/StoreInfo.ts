@@ -58,7 +58,7 @@ export const storeInfo: StoreInfo = {
     "Household Essentials",
   ],
   geolocation: { latitude: 38.899, longitude: -77.021 },
-  paymentOptions: ["Cash", "Credit Card", "Mobile Payment"],
+  paymentOptions: ["Cash", "Credit Card", "Contactless Payments","Mobile Payments"],
   languagesSpoken: ["English", "Mandarin", "Cantonese"],
   socialLinks: [
     {
