@@ -170,20 +170,20 @@ const Home = () => {
           </a>
           <div className="Homepage-buttons text-light flex h-15 w-full items-center text-xs font-semibold md:text-lg lg:text-xl">
             <a
-              className="bg-primary flex h-full w-1/3 items-center justify-center rounded-l-xl p-2"
+              className="bg-primary hover:bg-secondary flex h-full w-1/3 items-center justify-center rounded-l-xl p-2"
               href="https://maps.app.goo.gl/X9o521xxJJfPKBGv5"
               target="_blank"
               rel="noopener noreferrer">
               Directions
             </a>
             <a
-              className="bg-primary border-light flex h-full w-1/3 items-center justify-center border-x p-2"
+              className="bg-primary hover:bg-secondary border-light flex h-full w-1/3 items-center justify-center border-x p-2"
               href="/products"
               rel="noopener noreferrer">
               Our Products
             </a>
             <a
-              className="bg-primary flex h-full w-1/3 items-center justify-center rounded-r-xl p-2"
+              className="bg-primary hover:bg-secondary flex h-full w-1/3 items-center justify-center rounded-r-xl p-2"
               href="tel:+12028420130"
               target="_blank"
               rel="noopener noreferrer">

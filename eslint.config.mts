@@ -69,5 +69,6 @@ export default defineConfig([
     ".vscode",
     "lib",
     "next-env.d.ts",
+    "next-sitemap.config.js"
   ]),
 ]);
