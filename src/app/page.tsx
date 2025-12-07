@@ -1,29 +1,247 @@
-import React from "react";
-import type { Metadata } from "next";
-import ThemeSwitcher from "@/components/ThemeSwitcher";
+"use client";
 
-export const metadata: Metadata = {
-  title: "Create Next App",
-  description: "This is a base site for Andy to create his websites.",
+import StoreStatus from "@/components/StoreStatus";
+import getTimeAsStr from "@/utils/getTimeAsStr";
+import React from "react";
+import { FaLocationDot, FaPhone } from "react-icons/fa6";
+
+const Home = () => {
+  const hoursByDay = [
+    {
+      day: 0,
+      label: "Sunday",
+      openingTime: { hour: 11, minute: 0 },
+      closingTime: { hour: 18, minute: 0 },
+      closed: false,
+    },
+    {
+      day: 1,
+      label: "Monday",
+      openingTime: { hour: 10, minute: 0 },
+      closingTime: { hour: 20, minute: 0 },
+      closed: false,
+    },
+    {
+      day: 2,
+      label: "Tuesday",
+      openingTime: { hour: 10, minute: 0 },
+      closingTime: { hour: 20, minute: 0 },
+      closed: false,
+    },
+    {
+      day: 3,
+      label: "Wednesday",
+      openingTime: { hour: 10, minute: 0 },
+      closingTime: { hour: 20, minute: 0 },
+      closed: false,
+    },
+    {
+      day: 4,
+      label: "Thursday",
+      openingTime: { hour: 10, minute: 0 },
+      closingTime: { hour: 20, minute: 0 },
+      closed: false,
+    },
+    {
+      day: 5,
+      label: "Friday",
+      openingTime: { hour: 10, minute: 0 },
+      closingTime: { hour: 20, minute: 0 },
+      closed: false,
+    },
+    {
+      day: 6,
+      label: "Saturday",
+      openingTime: { hour: 10, minute: 0 },
+      closingTime: { hour: 20, minute: 0 },
+      closed: false,
+    },
+  ];
+
+  const storeServices = [
+    "In-store shopping",
+    "In-store pickup",
+    "Phone orders",
+    "In-store shopping",
+    "In-store pickup",
+    "Phone orders",
+    "In-store shopping",
+    "In-store pickup",
+    "Phone orders",
+    "In-store shopping",
+    "In-store pickup",
+    "Phone orders",
+    "In-store shopping",
+    "In-store pickup",
+    "Phone orders",
+    "In-store shopping",
+    "In-store pickup",
+    "Phone orders",
+    "In-store shopping",
+    "In-store pickup",
+    "Phone orders",
+    "In-store shopping",
+    "In-store pickup",
+    "Phone orders",
+    "In-store shopping",
+    "In-store pickup",
+    "Phone orders",
+    "In-store shopping",
+    "In-store pickup",
+    "Phone orders",
+    "In-store shopping",
+    "In-store pickup",
+    "Phone orders",
+    "In-store shopping",
+    "In-store pickup",
+    "Phone orders",
+    "In-store shopping",
+    "In-store pickup",
+    "Phone orders",
+    "In-store shopping",
+    "In-store pickup",
+    "Phone orders",
+    "In-store shopping",
+    "In-store pickup",
+    "Phone orders",
+    "In-store shopping",
+    "In-store pickup",
+    "Phone orders",
+    "In-store shopping",
+    "In-store pickup",
+    "Phone orders",
+    "In-store shopping",
+    "In-store pickup",
+    "Phone orders",
+  ];
+
+  const today = new Date().getDay();
+
+  return (
+    <section className="Homepage flex grow lg:mx-auto lg:w-4/5 xl:w-3/5">
+      <div className="Homepage-container flex h-fit w-full flex-wrap text-lg">
+        <div className="Homepage-imageContainer order-1 w-full p-4 md:order-2 md:w-1/3">
+          <img
+            className="Homepage-image aspect-square w-full rounded-4xl"
+            src="temp.jpeg"
+          />
+        </div>
+        <div className="Homepage-informationContainer order-2 flex h-fit w-full flex-col items-center justify-center gap-4 p-4 md:order-1 md:w-2/3">
+          <h1 className="Homepage-title text-primary text-center text-5xl font-bold">
+            Chinatown Market
+          </h1>
+          <StoreStatus
+            mainClassName="Homepage-storeStatus"
+            hoursByDay={hoursByDay}
+          />
+          <a
+            className="Homepage-address flex self-start sm:justify-center sm:self-center"
+            href="https://maps.app.goo.gl/X9o521xxJJfPKBGv5"
+            target="_blank"
+            rel="noopener noreferrer">
+            <FaLocationDot size={32} className="text-primary mr-2" />
+            <address className="text-xl not-italic">
+              521 H St NW, Washington DC 20001
+            </address>
+          </a>
+          <a
+            className="Homepage-phoneNumber flex self-start sm:justify-center sm:self-center"
+            href="tel:+12028420130"
+            target="_blank"
+            rel="noopener noreferrer">
+            <FaPhone size={32} className="text-primary mr-2" />
+            <p className="text-xl text-blue-600 underline">(202) 842-0130</p>
+          </a>
+          <div className="Homepage-buttons text-light flex h-15 w-full items-center text-xs font-semibold md:text-lg lg:text-xl">
+            <a
+              className="bg-primary flex h-full w-1/3 items-center justify-center rounded-l-xl p-2"
+              href="https://maps.app.goo.gl/X9o521xxJJfPKBGv5"
+              target="_blank"
+              rel="noopener noreferrer">
+              Directions
+            </a>
+            <a
+              className="bg-primary border-light flex h-full w-1/3 items-center justify-center border-x p-2"
+              href="/products"
+              rel="noopener noreferrer">
+              Our Products
+            </a>
+            <a
+              className="bg-primary flex h-full w-1/3 items-center justify-center rounded-r-xl p-2"
+              href="tel:+12028420130"
+              target="_blank"
+              rel="noopener noreferrer">
+              Call Us
+            </a>
+          </div>
+        </div>
+        <div className="Homepage-storeHours order-3 flex h-fit w-full flex-col gap-4 p-4 sm:w-1/2 2xl:w-1/3">
+          <h3 className="Homepage-storeHoursText text-2xl font-semibold">
+            Store Hours
+          </h3>
+          <StoreStatus
+            mainClassName="Homepage-storeStatus"
+            hoursByDay={hoursByDay}
+          />
+          <div className="Homepage-storeHoursList w-full">
+            {[
+              ...hoursByDay.slice(today), // from today → end of week
+              ...hoursByDay.slice(0, today), // from start → yesterday
+            ].map(({ day, label, openingTime, closingTime, closed }) => (
+              <div
+                key={day}
+                className={`Homepage-storeHour flex w-full justify-between ${new Date().getDay() === day ? "text-primary font-semibold" : ""}`}>
+                <p className="">{label}</p>
+                <p className="">
+                  {closed
+                    ? "Closed"
+                    : `${getTimeAsStr(openingTime)} - ${getTimeAsStr(closingTime)}`}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+        <div className="Homepage-storeServices order-4 flex h-fit w-full flex-col gap-4 p-4 sm:w-1/2 2xl:w-1/3">
+          <h3 className="Homepage-text text-2xl font-semibold">
+            Store Services
+          </h3>
+          <div className="aspect-square w-full overflow-auto">
+            {" "}
+            <ul className="flex w-full list-disc flex-wrap pl-6">
+              {storeServices.map((service, index) => (
+                <li key={index} className="w-full md:w-1/2 md:pr-6">
+                  {service}
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+        <div className="Homepage-googleMaps order-5 flex h-fit w-full flex-col gap-4 p-4 md:w-1/2 xl:w-1/3">
+          <h3 className="Homepage-text text-2xl font-semibold">
+            Get Directions
+          </h3>
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d194.06554962369867!2d-77.01988244972426!3d38.89999948984012!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89b7b78dd004524d%3A0x49ffad98ebc7e2d2!2sChinatown%20Market!5e0!3m2!1sen!2sus!4v1764724541255!5m2!1sen!2sus"
+            className="aspect-square w-full rounded-4xl"
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+          />
+        </div>
+        <div className="Homepage-about order-6 flex h-fit w-full flex-col gap-4 p-4 md:w-1/2 xl:w-2/3">
+          <h3 className="Homepage-text text-2xl font-semibold">About Us</h3>
+          <p className="">
+            Chinatown Market is a family owned small shop right in the heart of
+            Washington, DC&apos;s Chinatown. We work hard every day to provide a
+            convenient place to purchase snacks, drinks, household items, and
+            much more. We started this business to give good quality at fair
+            prices, and we always try to treat customers like family. Whether
+            you need everyday items or a quick Asian snack, our store is happy
+            to welcome you.
+          </p>
+        </div>
+      </div>
+    </section>
+  );
 };
-const Home = () => (
-  <section className="Homepage flex flex-grow">
-    <div className="Homepage-container flex w-full flex-col gap-12 p-8 text-center xl:mx-auto xl:w-9/10">
-      <h1 className="Homepage-text text-primary text-6xl font-bold">
-        Primary Color Text
-      </h1>
-      <h2 className="Homepage-text text-secondary text-4xl font-bold">
-        Secondary Color Text
-      </h2>
-      <h3 className="Homepage-text text-tertiary text-2xl font-bold">
-        Tertiary Color Text
-      </h3>
-      <p className="Homepage-text text-dark dark:text-light text-xl font-bold">
-        Text Color Text
-      </p>
-      <ThemeSwitcher />
-    </div>
-  </section>
-);
 
 export default Home;

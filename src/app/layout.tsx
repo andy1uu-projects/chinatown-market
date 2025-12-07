@@ -26,7 +26,7 @@ const RootLayout = ({
 }: Readonly<{
   children: React.ReactNode;
 }>) => (
-  <html lang="en" className="light">
+  <html lang="en" className="light" style={{ colorScheme: "light" }}>
     <body className={rubik.className}>
       <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
         <main className="flex min-h-screen w-full overflow-x-hidden overflow-y-auto">

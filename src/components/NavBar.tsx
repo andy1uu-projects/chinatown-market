@@ -1,11 +1,9 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
-import { MdHome } from "react-icons/md";
 import NavBarLink from "./NavBarLink";
 import { motion, useAnimation } from "framer-motion";
-
-const iconSize = 36;
+import ThemeSwitcher from "./ThemeSwitcher";
 
 const NavBar = () => {
   const [open, setOpen] = useState(false);
@@ -38,21 +36,12 @@ const NavBar = () => {
       keyProp: "home",
       label: "Home",
       link: "/",
-      icon: <MdHome size={iconSize} className="my-auto" />,
       open: open,
     },
     {
-      keyProp: "Tab 1",
-      label: "Tab 1",
-      link: "/tab1",
-      icon: <MdHome size={iconSize} className="my-auto" />,
-      open: open,
-    },
-    {
-      keyProp: "Tab 2",
-      label: "Tab 2",
-      link: "/tab2",
-      icon: <MdHome size={iconSize} className="my-auto" />,
+      keyProp: "products",
+      label: "Our Products",
+      link: "/products",
       open: open,
     },
   ];
@@ -101,9 +90,9 @@ const NavBar = () => {
               key={navBarLink.keyProp}
               label={navBarLink.label}
               link={navBarLink.link}
-              icon={navBarLink.icon}
             />
           ))}
+          <ThemeSwitcher />
         </motion.div>
       </motion.div>
       <motion.div className="NavBar-desktopMenu hidden gap-8 lg:flex">
@@ -112,7 +101,6 @@ const NavBar = () => {
             key={navBarLink.keyProp}
             label={navBarLink.label}
             link={navBarLink.link}
-            icon={navBarLink.icon}
           />
         ))}
       </motion.div>
