@@ -5176,7 +5176,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"baseline-browser-mapping@npm:^2.8.3":
+"baseline-browser-mapping@npm:^2.8.3, baseline-browser-mapping@npm:^2.9.10":
   version: 2.9.10
   resolution: "baseline-browser-mapping@npm:2.9.10"
   bin:
@@ -5191,15 +5191,6 @@ __metadata:
   bin:
     baseline-browser-mapping: dist/cli.js
   checksum: 10/71cf80f822e74e0f0109a9ed69d87fdb128d01bf06670a2ef91166a3eb636034e0a013d76cd9915a9d38594f649848c8c1ef6cbe39ed417f38314ff5bd22e393
-  languageName: node
-  linkType: hard
-
-"baseline-browser-mapping@npm:^2.9.10":
-  version: 2.9.10
-  resolution: "baseline-browser-mapping@npm:2.9.10"
-  bin:
-    baseline-browser-mapping: dist/cli.js
-  checksum: 10/e73b5b3cb9cef459f7c4d0d318f11f0f461fd0c7da390e2aa0279d497f4f7dfb8625b97d1e73a06a40e9e9070d4038b1cb77abeab9e1c3784c0f64c48c018468
   languageName: node
   linkType: hard
 
