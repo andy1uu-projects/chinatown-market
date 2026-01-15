@@ -4980,7 +4980,7 @@ __metadata:
     next-themes: "npm:^0.4.6"
     postcss: "npm:^8.5.6"
     prettier: "npm:^3.8.0"
-    prettier-plugin-tailwindcss: "npm:^0.7.1"
+    prettier-plugin-tailwindcss: "npm:^0.7.2"
     react: "npm:^19.2.3"
     react-dom: "npm:^19.2.3"
     react-icons: "npm:^5.5.0"
@@ -7492,7 +7492,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"prettier-plugin-tailwindcss@npm:^0.7.1":
+"prettier-plugin-tailwindcss@npm:^0.7.2":
   version: 0.7.2
   resolution: "prettier-plugin-tailwindcss@npm:0.7.2"
   peerDependencies:
