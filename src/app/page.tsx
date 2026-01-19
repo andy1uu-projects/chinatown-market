@@ -11,15 +11,18 @@ import { FaLocationDot, FaPhone } from "react-icons/fa6";
 const Home = () => {
   const storeServices: string[] = [
     // Language & Accessibility
-    "Chinese speaking staff",
-    "Accessibility entrance",
+    "Chinese Speaking Staff",
+    "Accessibility Entrance",
 
     // Shopping & Ordering
-    "In-store shopping",
-    "In-store pickup",
-    "Phone orders",
+    "In-store Shopping",
+    // "In-store pickup",
+    // "Phone orders",
 
     // Payment & Checkout
+    "Cash Payments Preferred",
+    "Accepts Debit Card Payments ($5 minimum)",
+    "Accepts Credit Card Payments ($10 minimum)",
     "Accepts Contactless Payments",
     //"EBT/SNAP acceptance",
 

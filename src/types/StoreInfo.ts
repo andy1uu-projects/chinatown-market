@@ -32,7 +32,7 @@ export const storeInfo: StoreInfo = {
   description:
     "Chinatown Market is a family owned small shop right in the heart of " +
     "Washington, DC's Chinatown. We work hard every day to provide a " +
-    "convenient place to purchase snacks, drinks, household items, and much " +
+    "convenient place to purchase snacks, drinks, household items, Asian groceries, and much " +
     "more. We started this business to give good quality at fair prices, and " +
     "we always try to treat customers like family. Whether you need everyday " +
     "items or a quick Asian snack, our store is happy to welcome you.",
