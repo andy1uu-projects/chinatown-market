@@ -5,7 +5,7 @@ import React, { useEffect, useState } from "react";
 import { motion, useAnimation } from "framer-motion";
 
 import NavBarLink from "./NavBarLink";
-import ThemeSwitcher from "./ThemeSwitcher";
+
 const NavBar = () => {
   const [open, setOpen] = useState(false);
   const controls = useAnimation();
@@ -94,10 +94,7 @@ const NavBar = () => {
               transition: { duration: 0.3, ease: "easeOut" },
             },
           }}>
-          <div className="h-30">
-            <ThemeSwitcher className="hover:bg-secondary text-light rounded-xl p-5 text-5xl" />
-          </div>
-          <div className="flex flex-col gap-8 px-4">
+          <div className="flex flex-col gap-8 p-8">
             {navBarLinks.map((navBarLink) => (
               <NavBarLink
                 key={navBarLink.keyProp}
@@ -116,7 +113,6 @@ const NavBar = () => {
             link={navBarLink.link}
           />
         ))}
-        <ThemeSwitcher className="hover:bg-secondary dark:text-light bg-primary rounded-full p-2 text-4xl" />
       </motion.div>
     </>
   );
