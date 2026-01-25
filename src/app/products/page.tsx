@@ -53,7 +53,7 @@ const Products = async ({
                       key={index}
                       className="Product relative flex h-fit w-[calc(50%-0.5rem)] flex-col rounded-xl border border-gray-300 p-4 shadow-md sm:w-[calc(33.33%-0.67rem)] md:w-[calc(25%-0.75rem)]">
                       {!product.in_stock && (
-                        <p className="absolute top-0 left-0 flex h-full w-full items-center justify-center rounded-xl bg-gray-300 p-4 text-center text-6xl text-wrap opacity-90">
+                        <p className="absolute top-0 left-0 z-10 flex h-full w-full items-center justify-center rounded-xl bg-gray-300 p-4 text-center text-6xl text-wrap opacity-90">
                           Out of Stock
                         </p>
                       )}

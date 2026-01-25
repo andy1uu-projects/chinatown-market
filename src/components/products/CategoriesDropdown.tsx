@@ -41,7 +41,7 @@ const CategoriesDropdown = ({
         />
       </div>
       {open && (
-        <ul className="bg-light absolute left-0 w-full rounded-xl border border-gray-300 shadow-md">
+        <ul className="bg-light absolute left-0 z-50 w-full rounded-xl border border-gray-300 shadow-md">
           {categories.map((category) => (
             <li
               key={category.id}
