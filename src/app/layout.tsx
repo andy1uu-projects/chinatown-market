@@ -1,7 +1,6 @@
 import React from "react";
 
 import { Metadata } from "next";
-import { ThemeProvider } from "next-themes";
 
 import { Rubik } from "next/font/google";
 import { storeInfo } from "@/types/StoreInfo";
@@ -66,18 +65,16 @@ const RootLayout = ({
 }: Readonly<{
   children: React.ReactNode;
 }>) => (
-  <html lang="en" className="light dark" style={{ colorScheme: "light" }}>
+  <html lang="en">
     <StoreSchema storeInfo={storeInfo} />
     <body className={rubik.className}>
-      <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
-        <main className="bg-light dark:bg-dark text-dark dark:text-light flex min-h-screen w-full overflow-x-hidden overflow-y-auto">
-          <div className="flex w-full flex-col">
-            <Header />
-            {children}
-            <Footer />
-          </div>
-        </main>
-      </ThemeProvider>
+      <main className="bg-light text-dark flex min-h-screen w-full overflow-x-hidden overflow-y-auto">
+        <div className="flex w-full flex-col">
+          <Header />
+          {children}
+          <Footer />
+        </div>
+      </main>
       <Analytics />
       <SpeedInsights />
     </body>

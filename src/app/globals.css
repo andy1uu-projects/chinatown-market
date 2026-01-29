@@ -9,5 +9,3 @@
   --color-open: #33a679;
   --font-rubik: "Rubik", "sans-serif";
 }
-
-@custom-variant dark (&:is(.dark *));

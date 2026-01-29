@@ -37,7 +37,7 @@ const Home = () => {
       <div className="Homepage-container l:text-2xl flex h-fit w-full flex-wrap text-lg lg:text-xl">
         <div className="Homepage-imageContainer order-1 w-full p-4 md:order-2 md:w-1/3">
           <img
-            className="Homepage-image aspect-square w-full rounded-4xl opacity-80 shadow-lg"
+            className="Homepage-image aspect-square w-full rounded-4xl opacity-80 shadow-xl"
             src={"storefront.jpg"}
             alt="Chinatown Market Storefront"
           />
@@ -135,7 +135,7 @@ const Home = () => {
           </h3>
           <iframe
             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d194.06554962369867!2d-77.01988244972426!3d38.89999948984012!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89b7b78dd004524d%3A0x49ffad98ebc7e2d2!2sChinatown%20Market!5e0!3m2!1sen!2sus!4v1764724541255!5m2!1sen!2sus"
-            className="aspect-square w-full rounded-4xl opacity-80 shadow-lg"
+            className="aspect-square w-full rounded-4xl opacity-80 shadow-xl"
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
           />
