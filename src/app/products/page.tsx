@@ -51,14 +51,14 @@ const Products = async ({
                   products?.map((product, index) => (
                     <div
                       key={index}
-                      className="Product relative flex h-fit w-[calc(50%-0.5rem)] flex-col rounded-xl border border-gray-300 p-4 shadow-md sm:w-[calc(33.33%-0.67rem)] md:w-[calc(25%-0.75rem)]">
+                      className="Product relative flex h-85 w-[calc(50%-0.5rem)] flex-col rounded-xl border border-gray-300 p-4 shadow-md sm:w-[calc(33.33%-0.67rem)] md:w-[calc(25%-0.75rem)]">
                       {!product.in_stock && (
                         <p className="absolute top-0 left-0 z-10 flex h-full w-full items-center justify-center rounded-xl bg-gray-300 p-4 text-center text-6xl text-wrap opacity-90">
                           Out of Stock
                         </p>
                       )}
                       <img
-                        className="Product-image mx-auto mb-2 aspect-square w-35 xl:w-45"
+                        className="Product-image mx-auto mb-2 h-35 xl:h-45"
                         src={product.image_url}
                         alt={product.title}
                       />
@@ -68,7 +68,7 @@ const Products = async ({
                       <h2 className="Product-name text-primary text-md mb-4 line-clamp-3 font-semibold">
                         {product.title}
                       </h2>
-                      <p className="Product-price text-sm font-semibold">
+                      <p className="Product-price text-sm font-semibold hidden">
                         ${product.price.toFixed(2)}
                         <span className="font-normal text-gray-400 italic">
                           /{product.amount_for_price}
