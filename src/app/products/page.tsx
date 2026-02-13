@@ -3,6 +3,7 @@ import chinatownMarketBaseAPI from "../api/api";
 import CategoriesDropdown from "@/components/products/CategoriesDropdown";
 import CategoriesList from "@/components/products/CategoriesList";
 import ProductsSearchBar from "@/components/products/ProductsSearchBar";
+import { storeInfo } from "@/types/StoreInfo";
 
 const Products = async ({
   searchParams,
@@ -31,6 +32,18 @@ const Products = async ({
         </h2>
       ) : (
         <div className="Products-container flex w-full flex-col gap-4 p-4 pt-0 text-lg lg:text-xl">
+          <div className="mx-auto text-center">
+            More products are coming to the website soon! In the meantime, if
+            you have any questions about products, please contact us at
+            <a
+              className="Homepage-phoneNumber ml-1 text-blue-600 underline"
+              href={`tel:+1${storeInfo.phone.replace(/\D/g, "")}`}
+              target="_blank"
+              rel="noopener noreferrer">
+              {storeInfo.phone}
+            </a>
+            .
+          </div>
           <ProductsSearchBar className="hidden lg:flex" category={category} />
           <div className="flex w-full flex-col gap-4 lg:flex-row lg:gap-4">
             <div className="flex w-full flex-col gap-4 lg:w-1/4">
@@ -68,7 +81,7 @@ const Products = async ({
                       <h2 className="Product-name text-primary text-md mb-4 line-clamp-3 font-semibold">
                         {product.title}
                       </h2>
-                      <p className="Product-price text-sm font-semibold hidden">
+                      <p className="Product-price hidden text-sm font-semibold">
                         ${product.price.toFixed(2)}
                         <span className="font-normal text-gray-400 italic">
                           /{product.amount_for_price}
