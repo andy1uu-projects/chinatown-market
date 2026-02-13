@@ -5,7 +5,6 @@ export type Category = {
 
 export const categories: Category[] = [
   { id: "", label: "All Products" },
-  { id: "alcohol", label: "Alcohol" },
   { id: "beauty", label: "Beauty" },
 
   { id: "drinks", label: "Drinks" },
@@ -15,7 +14,6 @@ export const categories: Category[] = [
 
   { id: "health", label: "Health" },
   { id: "household", label: "Household" },
-  { id: "tobacco", label: "Tobacco" },
   { id: "snacks", label: "Snacks" },
 
   { id: "other", label: "Other" },
