@@ -56,7 +56,7 @@ export const storeHours: StoreHours[] = [
     day: 6,
     label: "Saturday",
     openingTime: { hour: 11, minute: 0 },
-    closingTime: { hour: 21, minute: 0 },
+    closingTime: { hour: 18, minute: 0 },
     closed: false,
   },
 ];
