@@ -22,7 +22,7 @@ const Products = async ({
     getProducts = getProducts.ilike("title", `%${title}%`);
   }
 
-  const { data: products, error } = await getProducts;
+  const { data: products, error } = await getProducts.order("title", { ascending: true });;
 
   return (
     <section className="Products flex grow xl:mx-auto xl:w-4/5">
@@ -64,7 +64,7 @@ const Products = async ({
                   products?.map((product, index) => (
                     <div
                       key={index}
-                      className="Product relative flex h-85 w-[calc(50%-0.5rem)] flex-col rounded-xl border border-gray-300 p-4 shadow-md sm:w-[calc(33.33%-0.67rem)] md:w-[calc(25%-0.75rem)]">
+                      className="Product relative flex h-75 xl:h-85 w-[calc(50%-0.5rem)] flex-col rounded-xl border border-gray-300 p-4 shadow-md sm:w-[calc(33.33%-0.67rem)] md:w-[calc(25%-0.75rem)]">
                       {!product.in_stock && (
                         <p className="absolute top-0 left-0 z-10 flex h-full w-full items-center justify-center rounded-xl bg-gray-300 p-4 text-center text-6xl text-wrap opacity-90">
                           Out of Stock
