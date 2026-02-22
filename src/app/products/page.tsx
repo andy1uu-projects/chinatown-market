@@ -70,11 +70,13 @@ const Products = async ({
                           Out of Stock
                         </p>
                       )}
+                      <div className="Product-imageContainer mx-auto mb-2 w-35 h-35 xl:w-45 xl:h-45">
                       <img
-                        className="Product-image mx-auto mb-2 h-35 xl:h-45"
+                        className="Product-image h-full w-full object-contain"
                         src={product.image_url}
                         alt={product.title}
-                      />
+                        />
+                        </div>
                       <p className="Product-brand text-sm font-medium text-gray-400">
                         {product.brand}
                       </p>
