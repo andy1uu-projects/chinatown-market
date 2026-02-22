@@ -2,7 +2,9 @@
 
 import React from "react";
 
-const Product = ({ product }: { product: any }) => (
+import type { Product } from "@/types/products/Product";
+
+const Product = ({ product }: { product: Product }) => (
   <div className="Product relative flex h-75 w-[calc(50%-0.5rem)] flex-col rounded-xl border border-gray-300 p-4 shadow-md sm:w-[calc(33.33%-0.67rem)] md:w-[calc(25%-0.75rem)] xl:h-85">
     {!product.in_stock && (
       <p className="absolute top-0 left-0 z-10 flex h-full w-full items-center justify-center rounded-xl bg-gray-300 p-4 text-center text-6xl text-wrap opacity-90">
