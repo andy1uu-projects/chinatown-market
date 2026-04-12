@@ -36,8 +36,7 @@ const Products = async ({
       ) : (
         <div className="Products-container flex w-full flex-col gap-4 p-4 pt-0 text-lg lg:text-xl">
           <div className="mx-auto text-center">
-            More products are coming to the website soon! In the meantime, if
-            you have any questions about products, please contact us at
+            If you have any questions about products, please contact us at
             <a
               className="Homepage-phoneNumber ml-1 text-blue-600 underline"
               href={`tel:+1${storeInfo.phone.replace(/\D/g, "")}`}
