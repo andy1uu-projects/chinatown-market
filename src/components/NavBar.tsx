@@ -14,7 +14,7 @@ const NavBar = () => {
     if (typeof window !== "undefined") {
       if (open) {
         controls.start({
-          width: window.innerWidth - 48,
+          width: window.innerWidth - 32,
           height: window.innerHeight - 32,
           opacity: 1,
           transition: { duration: 0.7, ease: "easeIn" },

@@ -27,7 +27,7 @@
     "strict": true,
     "module": "ESNext",
     "target": "ES6",
-    "moduleResolution": "Node",
+    "moduleResolution": "bundler",
     "esModuleInterop": true,
     "allowJs": true
   },
@@ -36,8 +36,9 @@
     "**/*.ts",
     "**/*.tsx",
     ".next/types/**/*.ts",
-    ".next/dev/types/**/*.ts"
-, "next-sitemap.config.js"  ],
+    ".next/dev/types/**/*.ts",
+    "next-sitemap.config.js"
+  ],
   "exclude": [
     "node_modules",
     "dist",
