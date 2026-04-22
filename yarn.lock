@@ -5091,7 +5091,7 @@ __metadata:
     react: "npm:^19.2.5"
     react-dom: "npm:^19.2.5"
     react-icons: "npm:^5.6.0"
-    tailwindcss: "npm:^4.2.3"
+    tailwindcss: "npm:^4.2.4"
     typescript: "npm:^5.9.3"
   languageName: unknown
   linkType: soft
@@ -8384,10 +8384,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tailwindcss@npm:4.2.3, tailwindcss@npm:^4.2.3":
+"tailwindcss@npm:4.2.3":
   version: 4.2.3
   resolution: "tailwindcss@npm:4.2.3"
   checksum: 10/c54fd96d98d7813201a486ce1b1e4f5b3d24278ea1353304ab596727624d291e0fcba466d9149e725f45cccdf0b8f2320134679fdf50828a97b4d003f075d213
+  languageName: node
+  linkType: hard
+
+"tailwindcss@npm:^4.2.4":
+  version: 4.2.4
+  resolution: "tailwindcss@npm:4.2.4"
+  checksum: 10/54734efe725d1717fb9064940d705852448fb91a7fc78399a2d4263dc0fd4c260017baa13362f13f604bbfd4a0a882b83253c0cd6f14fe80454fd916966e8d72
   languageName: node
   linkType: hard
 
