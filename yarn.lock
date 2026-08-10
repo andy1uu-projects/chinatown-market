@@ -4271,21 +4271,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@supabase/auth-js@npm:2.112.0":
-  version: 2.112.0
-  resolution: "@supabase/auth-js@npm:2.112.0"
+"@supabase/auth-js@npm:2.112.2":
+  version: 2.112.2
+  resolution: "@supabase/auth-js@npm:2.112.2"
   dependencies:
     tslib: "npm:2.8.1"
-  checksum: 10/3977f52b3986d1b6caa5652c9e8b0d946e44f738e00a3f48b9c0c2af30fb131a9e1c339b6dcd3985520d2e79dfdd14bc15125eb3ad797934412b34b74a3ca197
+  checksum: 10/e020cff2371e412b5c3d6c336c350fd4234f677a8fd4d0051b8c8dc94b8012d3f249a839767ba64e7cde144f53af8a47c0c06cbf587169a400c01017a3d9d769
   languageName: node
   linkType: hard
 
-"@supabase/functions-js@npm:2.112.0":
-  version: 2.112.0
-  resolution: "@supabase/functions-js@npm:2.112.0"
+"@supabase/functions-js@npm:2.112.2":
+  version: 2.112.2
+  resolution: "@supabase/functions-js@npm:2.112.2"
   dependencies:
     tslib: "npm:2.8.1"
-  checksum: 10/30b1fbfb85955f4931930424974206cb953d6a945d5e82566d5788b260855af3236a44a5e2fbf83fa7fe5af9b075dde45447cc34b45020d9195f3a8dadeca500
+  checksum: 10/76591ab5692b5f366df71ed512e0a4da23d28831cc3c7a6feaef6921f33228c48d87b440ca413a0d9e009c50bd920350f36f1277690d8acff9e5c59cfb453e9e
   languageName: node
   linkType: hard
 
@@ -4296,50 +4296,50 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@supabase/postgrest-js@npm:2.112.0":
-  version: 2.112.0
-  resolution: "@supabase/postgrest-js@npm:2.112.0"
+"@supabase/postgrest-js@npm:2.112.2":
+  version: 2.112.2
+  resolution: "@supabase/postgrest-js@npm:2.112.2"
   dependencies:
     tslib: "npm:2.8.1"
-  checksum: 10/05cf0db2f49721f9176024328c49a07173d0c50c02770a95935b43a220c0733f4b79bf8f85b5ca651290302f53f3ef03a2979e2768501c2bb024595121f60e26
+  checksum: 10/f2592cc6545aec749d5e6e48419119d1bd3fc97cd2382aafb392070ecd61784e65f971cb7c0352190c7b764dd84a451542272016045151df471640516df444fc
   languageName: node
   linkType: hard
 
-"@supabase/realtime-js@npm:2.112.0":
-  version: 2.112.0
-  resolution: "@supabase/realtime-js@npm:2.112.0"
+"@supabase/realtime-js@npm:2.112.2":
+  version: 2.112.2
+  resolution: "@supabase/realtime-js@npm:2.112.2"
   dependencies:
     "@supabase/phoenix": "npm:0.4.5"
     tslib: "npm:2.8.1"
-  checksum: 10/c66f524845abcab55cbc899bf5aeb23d51fb95d98bbdcdacad4fdb8a03c8b32ba88755bd8fe28ce3bb04f1964f173cf6aa4cd95db4a4e57daf3da67610bb79ca
+  checksum: 10/f4ba14ab086f31cf9aa9d89cdcf305c8439495882ef2c233b2a5587dae6b91eaa661ae03144240526056684999e1d975fce18b3bd8711ec906ee8a32821fe802
   languageName: node
   linkType: hard
 
-"@supabase/storage-js@npm:2.112.0":
-  version: 2.112.0
-  resolution: "@supabase/storage-js@npm:2.112.0"
+"@supabase/storage-js@npm:2.112.2":
+  version: 2.112.2
+  resolution: "@supabase/storage-js@npm:2.112.2"
   dependencies:
     iceberg-js: "npm:^0.8.1"
     tslib: "npm:2.8.1"
-  checksum: 10/4d353fd33c1a64ed081562fcb31715819977c85309974c97c6dcba2ed321acea44e790df286d669c0ca824f900dce113d5a2c24c1e612cd21479444c9e62dc7f
+  checksum: 10/5548c1787218c06e3b1f2af59823b80496b64fdba2017e702745de0313608d1b4257b7efb71d0acb6c7addc9d421cba950b7ba9e56ebeeb936c233d61b7d4082
   languageName: node
   linkType: hard
 
-"@supabase/supabase-js@npm:^2.112.0":
-  version: 2.112.0
-  resolution: "@supabase/supabase-js@npm:2.112.0"
+"@supabase/supabase-js@npm:^2.112.2":
+  version: 2.112.2
+  resolution: "@supabase/supabase-js@npm:2.112.2"
   dependencies:
-    "@supabase/auth-js": "npm:2.112.0"
-    "@supabase/functions-js": "npm:2.112.0"
-    "@supabase/postgrest-js": "npm:2.112.0"
-    "@supabase/realtime-js": "npm:2.112.0"
-    "@supabase/storage-js": "npm:2.112.0"
+    "@supabase/auth-js": "npm:2.112.2"
+    "@supabase/functions-js": "npm:2.112.2"
+    "@supabase/postgrest-js": "npm:2.112.2"
+    "@supabase/realtime-js": "npm:2.112.2"
+    "@supabase/storage-js": "npm:2.112.2"
   peerDependencies:
     "@opentelemetry/api": ">=1.0.0"
   peerDependenciesMeta:
     "@opentelemetry/api":
       optional: true
-  checksum: 10/a9bcfab5559875afd6b589121cfefefbe87ca3f5bf534ad3b0a619c81dd81e29b43b99174bb8a555e1ee25505ba27efc5c419d5d446e79c5b7f2ce5669fd98fe
+  checksum: 10/7bebb1e8b6fca2434e4f22462ce77228ec6f233d674332da4c5f5dce157e1b2574cd8c52c75e4923dd0c2c3875a7abf07d35d1b73f7dd9608bc2fee27e134d9d
   languageName: node
   linkType: hard
 
@@ -5130,7 +5130,7 @@ __metadata:
   resolution: "andyluu-website-template@workspace:."
   dependencies:
     "@nextui-org/react": "npm:^2.6.11"
-    "@supabase/supabase-js": "npm:^2.112.0"
+    "@supabase/supabase-js": "npm:^2.112.2"
     "@tailwindcss/postcss": "npm:^4.3.3"
     "@types/node": "npm:^25.9.3"
     "@types/react": "npm:^19.2.18"
