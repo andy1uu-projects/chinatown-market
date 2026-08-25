@@ -5140,7 +5140,7 @@ __metadata:
     "@vercel/analytics": "npm:^2.0.1"
     "@vercel/speed-insights": "npm:^2.0.0"
     autoprefixer: "npm:^10.5.4"
-    baseline-browser-mapping: "npm:^2.11.16"
+    baseline-browser-mapping: "npm:^2.11.17"
     eslint: "npm:^9.39.4"
     eslint-config-next: "npm:16.3.2"
     eslint-config-prettier: "npm:^10.1.8"
@@ -5374,12 +5374,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"baseline-browser-mapping@npm:^2.11.16":
-  version: 2.11.16
-  resolution: "baseline-browser-mapping@npm:2.11.16"
+"baseline-browser-mapping@npm:^2.11.17":
+  version: 2.11.17
+  resolution: "baseline-browser-mapping@npm:2.11.17"
   bin:
     baseline-browser-mapping: dist/cli.cjs
-  checksum: 10/8c961213e4f0744355c67930e20b6305e6bfb2672822e0545beebe161b5605f73798ff8d10a245697d528ba0fa08fd79e10d180dbceec72a9d179cc42ab58652
+  checksum: 10/db1871f3dc0fae6dacdbc70945508c761f09ff2c8f3add4acc6ce7939d323e36f74ebc5c3d5c42bf55789523f4c087d7c7e7399f2933e6df4ba0e2bc428dd420
   languageName: node
   linkType: hard
 
