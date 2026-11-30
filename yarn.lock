@@ -5099,9 +5099,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vercel/speed-insights@npm:^2.1.0":
-  version: 2.1.0
-  resolution: "@vercel/speed-insights@npm:2.1.0"
+"@vercel/speed-insights@npm:^2.1.1":
+  version: 2.1.1
+  resolution: "@vercel/speed-insights@npm:2.1.1"
   peerDependencies:
     "@sveltejs/kit": ^1 || ^2 || ^3 || ^3.0.0-next.0
     next: ">= 13"
@@ -5109,7 +5109,7 @@ __metadata:
     react: ^18 || ^19 || ^19.0.0-rc
     svelte: ">= 4"
     vue: ^3
-    vue-router: ^4
+    vue-router: ^4 || ^5
   peerDependenciesMeta:
     "@sveltejs/kit":
       optional: true
@@ -5125,7 +5125,7 @@ __metadata:
       optional: true
     vue-router:
       optional: true
-  checksum: 10/01065d88f1b5bd416902f0176bd6c2ccecc76b3958081ef30bfb50b818320567ef886c655e6e0e6e06a263dc35807101c4f5f97c1d654c282fe0b4a8fd7c9298
+  checksum: 10/87317560ddaf8b0b942bea25f75d06a8f1dda5fb8c44590fba0681b56e8573b5c6642019837f3b0b6b40e64b1fce1551a588e4ef4909279460372f333e6575fb
   languageName: node
   linkType: hard
 
@@ -5172,7 +5172,7 @@ __metadata:
     "@typescript-eslint/eslint-plugin": "npm:^8.74.0"
     "@typescript-eslint/parser": "npm:^8.74.0"
     "@vercel/analytics": "npm:^2.0.1"
-    "@vercel/speed-insights": "npm:^2.1.0"
+    "@vercel/speed-insights": "npm:^2.1.1"
     autoprefixer: "npm:^10.7.0"
     baseline-browser-mapping: "npm:^2.11.39"
     eslint: "npm:^9.39.4"
