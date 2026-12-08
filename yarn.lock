@@ -5301,7 +5301,7 @@ __metadata:
     eslint-config-next: "npm:16.4.6"
     eslint-config-prettier: "npm:^10.1.9"
     eslint-plugin-prettier: "npm:^5.5.7"
-    motion: "npm:^12.43.0"
+    motion: "npm:^15.0.0"
     next: "npm:16.5.0"
     next-sitemap: "npm:^4.2.3"
     next-themes: "npm:^0.4.6"
@@ -6587,25 +6587,24 @@ __metadata:
   languageName: node
   linkType: hard
 
-"framer-motion@npm:^12.43.0":
-  version: 12.43.0
-  resolution: "framer-motion@npm:12.43.0"
+"framer-motion@npm:15.0.1":
+  version: 15.0.1
+  resolution: "framer-motion@npm:15.0.1"
   dependencies:
-    motion-dom: "npm:^12.43.0"
-    motion-utils: "npm:^12.39.0"
-    tslib: "npm:^2.4.0"
+    motion-dom: "npm:15.0.1"
+    motion-utils: "npm:15.0.0"
   peerDependencies:
-    "@emotion/is-prop-valid": "*"
     react: ^18.0.0 || ^19.0.0
     react-dom: ^18.0.0 || ^19.0.0
+    remix: ^3.1.0
   peerDependenciesMeta:
-    "@emotion/is-prop-valid":
-      optional: true
     react:
       optional: true
     react-dom:
       optional: true
-  checksum: 10/c8013cae9f1eec14af4fa769c6589a3af08ad7b4e7e0e9b67010d4a75ca12c347b8c735750ba798f6c5df09251e4c1f60c7650d24fb6fddc6328d022cdd7f11d
+    remix:
+      optional: true
+  checksum: 10/a01c1f728beb15b77c9da6929a89633d719e07cf638cb8db81bc5a45635b2c1f77d95cfa490e6a032de87719ce32d2153bc5efdbd4fe5a73e81a1f077ef433cd
   languageName: node
   linkType: hard
 
@@ -7527,40 +7526,39 @@ __metadata:
   languageName: node
   linkType: hard
 
-"motion-dom@npm:^12.43.0":
-  version: 12.43.0
-  resolution: "motion-dom@npm:12.43.0"
+"motion-dom@npm:15.0.1":
+  version: 15.0.1
+  resolution: "motion-dom@npm:15.0.1"
   dependencies:
-    motion-utils: "npm:^12.39.0"
-  checksum: 10/ac5f7164b77e317f265bf1382156e4a106a1091b442dc1c546f9b565c119baa9e139abec2c2c55ad710ad9d69c02c1c8b96a6932b1904726b64137e7c443f82d
+    motion-utils: "npm:15.0.0"
+  checksum: 10/400e13ff4791a251eb7d8d4376140f651b73b57a6c3a4977a0d1b4a591d561eefcc069a3f4a6a3ee81d2a1b25474be44937567d1b6bbd4e8f02f33876ad7b7da
   languageName: node
   linkType: hard
 
-"motion-utils@npm:^12.39.0":
-  version: 12.39.0
-  resolution: "motion-utils@npm:12.39.0"
-  checksum: 10/5aa2972bf38c44e44e0a39a70202ce69d585d88d28b37975ca0849756b8614e28d5ebd263ed806e94886b1fe684ce28ee630c4556c465581eaa6dca420249486
+"motion-utils@npm:15.0.0":
+  version: 15.0.0
+  resolution: "motion-utils@npm:15.0.0"
+  checksum: 10/37039571c89a74a3108224cbb9e778ded806c0f6a862b54bb6698565be4cb044633e8456796339281927b9898b33c2d5b7c350e830f4a92534232a170177a6a2
   languageName: node
   linkType: hard
 
-"motion@npm:^12.43.0":
-  version: 12.43.0
-  resolution: "motion@npm:12.43.0"
+"motion@npm:^15.0.0":
+  version: 15.0.1
+  resolution: "motion@npm:15.0.1"
   dependencies:
-    framer-motion: "npm:^12.43.0"
-    tslib: "npm:^2.4.0"
+    framer-motion: "npm:15.0.1"
   peerDependencies:
-    "@emotion/is-prop-valid": "*"
     react: ^18.0.0 || ^19.0.0
     react-dom: ^18.0.0 || ^19.0.0
+    remix: ^3.1.0
   peerDependenciesMeta:
-    "@emotion/is-prop-valid":
-      optional: true
     react:
       optional: true
     react-dom:
       optional: true
-  checksum: 10/3c37060bd3dd5ce8ed19adf46990e3fa10c9dd4dd70b1e3d83fd6d382ca33d2912a13ae51a4459410393039794927d07669ad6f1f8da215dfdf6cd31d5e545d1
+    remix:
+      optional: true
+  checksum: 10/7cc53b0d24e79c9a8f135124d368b459b90c5e76ee3aa720d75cdc440aeafbe22427db843798af47db6f8f9855a5e49072a9cd5c14b5ef5458bf3dc7d1f53239
   languageName: node
   linkType: hard
 
