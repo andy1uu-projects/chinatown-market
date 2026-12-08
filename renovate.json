@@ -1,6 +1,6 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
-    "local>andy1uu/utils:renovate"
+    "local>andy1uu-projects/.github:renovate"
   ]
 }
