@@ -4443,21 +4443,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@supabase/auth-js@npm:2.120.1":
-  version: 2.120.1
-  resolution: "@supabase/auth-js@npm:2.120.1"
+"@supabase/auth-js@npm:2.121.0":
+  version: 2.121.0
+  resolution: "@supabase/auth-js@npm:2.121.0"
   dependencies:
     tslib: "npm:2.8.1"
-  checksum: 10/581de58b7e9c7a3bbd48e0cc718ab3434d50ddd2af6173a47182717fda23914fdbf3eae948899fd54ef3b98cc43a061dfe0238741562b19fad357d564fa80e2f
+  checksum: 10/db67004aed543f6aa84b0b0386a4d16ef983b34cadefe9b61e3363fc8291dcc05fd3ba17b7c8ddbf8a6f6c72921b931b6332efdbfeecfe905662f19390ef4846
   languageName: node
   linkType: hard
 
-"@supabase/functions-js@npm:2.120.1":
-  version: 2.120.1
-  resolution: "@supabase/functions-js@npm:2.120.1"
+"@supabase/functions-js@npm:2.121.0":
+  version: 2.121.0
+  resolution: "@supabase/functions-js@npm:2.121.0"
   dependencies:
     tslib: "npm:2.8.1"
-  checksum: 10/71c7b6f3d3e441a602b4633772b349b681c9081e0889aa33fcb674d863a4163f1f1db4c09045cdb247c00ee216914d4137291177152e460c3f6db37ecc8948a0
+  checksum: 10/3b35cbca110fd79ce6585ec50cf2f4be9fc802a0313227b9ef7363daeae56a3fa4ad5369549fee336b4ae10726005444e7db5e9bcb43aef13af8cf0ac2aa8532
   languageName: node
   linkType: hard
 
@@ -4468,50 +4468,50 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@supabase/postgrest-js@npm:2.120.1":
-  version: 2.120.1
-  resolution: "@supabase/postgrest-js@npm:2.120.1"
+"@supabase/postgrest-js@npm:2.121.0":
+  version: 2.121.0
+  resolution: "@supabase/postgrest-js@npm:2.121.0"
   dependencies:
     tslib: "npm:2.8.1"
-  checksum: 10/50eb253f15f9b9fd22ab82c62972a38e08dccb5de821e1560bed4e0950d091264ac87c0de686f9f65f96bde08494fd9535ad86d2a3566cf1862e4f043ed056d9
+  checksum: 10/402be5d16605d226d68f559888cd53b2789328a7e7a9102699d0d1b50ea5f618da7772e238660b811ead557df9c05bbe40d27891fd3657d666f422d216192de0
   languageName: node
   linkType: hard
 
-"@supabase/realtime-js@npm:2.120.1":
-  version: 2.120.1
-  resolution: "@supabase/realtime-js@npm:2.120.1"
+"@supabase/realtime-js@npm:2.121.0":
+  version: 2.121.0
+  resolution: "@supabase/realtime-js@npm:2.121.0"
   dependencies:
     "@supabase/phoenix": "npm:0.4.5"
     tslib: "npm:2.8.1"
-  checksum: 10/a9962a5f328f9c338bed7b2b4ef8e61ffa391f650c46653fc0e094dd5b17c58a848b6e9257ff892d4f55ac0915db22adb949230edd4a34eb42b6a5d9773826b5
+  checksum: 10/9688b3d99ecdb7fcba8ad7f9bae1d51fd95eaa085a2e50691625e0774b33d8a969538097cc4c3b897fd7c7d5fe2804bea6d32873e28ad906c4fd4c6101e04cb9
   languageName: node
   linkType: hard
 
-"@supabase/storage-js@npm:2.120.1":
-  version: 2.120.1
-  resolution: "@supabase/storage-js@npm:2.120.1"
+"@supabase/storage-js@npm:2.121.0":
+  version: 2.121.0
+  resolution: "@supabase/storage-js@npm:2.121.0"
   dependencies:
     iceberg-js: "npm:^0.8.1"
     tslib: "npm:2.8.1"
-  checksum: 10/12d25ac819469b46256e86f7c3cd797da18643006993e1760a8c65eba9872815d238355cac332fa425bfa39966a9262faadae3d40d8e3623b7fe29b78761e009
+  checksum: 10/0346898baeda71c35ae7af8be55b5563e26fa6d0d06817ec14c962d690a1c375deae2d591841080ac0a2230acc23cb15c45ee81198f64640ad494dc5c62e3931
   languageName: node
   linkType: hard
 
 "@supabase/supabase-js@npm:^2.120.0":
-  version: 2.120.1
-  resolution: "@supabase/supabase-js@npm:2.120.1"
+  version: 2.121.0
+  resolution: "@supabase/supabase-js@npm:2.121.0"
   dependencies:
-    "@supabase/auth-js": "npm:2.120.1"
-    "@supabase/functions-js": "npm:2.120.1"
-    "@supabase/postgrest-js": "npm:2.120.1"
-    "@supabase/realtime-js": "npm:2.120.1"
-    "@supabase/storage-js": "npm:2.120.1"
+    "@supabase/auth-js": "npm:2.121.0"
+    "@supabase/functions-js": "npm:2.121.0"
+    "@supabase/postgrest-js": "npm:2.121.0"
+    "@supabase/realtime-js": "npm:2.121.0"
+    "@supabase/storage-js": "npm:2.121.0"
   peerDependencies:
     "@opentelemetry/api": ">=1.0.0"
   peerDependenciesMeta:
     "@opentelemetry/api":
       optional: true
-  checksum: 10/53bb77dcb3be8aceed651d72a4025152ca24dd27edb2bff8c8f2f937e2216f5660cde918d02d00235e40ec49c571576b8c724457afc223a9f1d586ff41628c17
+  checksum: 10/8bdb0acb2e6c81845344b8890d8fb23129b316f0fb0dde2410d7db5ade32c4dacecec0bcf10e124b34c725c86da0d55fb3f7a512ceac980ab40bcb5f8ac01045
   languageName: node
   linkType: hard
 
