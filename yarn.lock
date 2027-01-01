@@ -5856,9 +5856,9 @@ __metadata:
     baseline-browser-mapping: "npm:^2.11.46"
     eslint: "npm:^10.17.0"
     eslint-config-next: "npm:16.5.3"
-    eslint-config-prettier: "npm:^10.2.0"
+    eslint-config-prettier: "npm:^10.3.0"
     eslint-plugin-prettier: "npm:^5.5.7"
-    motion: "npm:^15.0.3"
+    motion: "npm:^15.1.0"
     next: "npm:16.5.3"
     next-sitemap: "npm:^4.2.3"
     next-themes: "npm:^0.4.6"
@@ -6636,14 +6636,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-config-prettier@npm:^10.2.0":
-  version: 10.2.0
-  resolution: "eslint-config-prettier@npm:10.2.0"
+"eslint-config-prettier@npm:^10.3.0":
+  version: 10.3.0
+  resolution: "eslint-config-prettier@npm:10.3.0"
   peerDependencies:
     eslint: ">=7.0.0"
   bin:
     eslint-config-prettier: bin/cli.js
-  checksum: 10/b9ced6e85464bd425786532e70b5e84f4e418e13adfe195af773c3a2ce3c25c544e36b2bf7a24a8f9544a74e9840dcb5ec9c9be5daf328ef61613ca3a6bf661b
+  checksum: 10/6d24cbf17a0261aff7d97478cff57edee48afc4878985f4c0bb48a3d38eeae73604053c75c86b3dacc8ff7ff03ce0309b02d40c70b53c1a12a4ab9bf0e939f11
   languageName: node
   linkType: hard
 
@@ -7060,12 +7060,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"framer-motion@npm:15.0.3":
-  version: 15.0.3
-  resolution: "framer-motion@npm:15.0.3"
+"framer-motion@npm:15.1.0":
+  version: 15.1.0
+  resolution: "framer-motion@npm:15.1.0"
   dependencies:
-    motion-dom: "npm:15.0.3"
-    motion-utils: "npm:15.0.0"
+    motion-dom: "npm:15.1.0"
+    motion-utils: "npm:15.0.4"
   peerDependencies:
     react: ^18.0.0 || ^19.0.0
     react-dom: ^18.0.0 || ^19.0.0
@@ -7077,7 +7077,7 @@ __metadata:
       optional: true
     remix:
       optional: true
-  checksum: 10/f25c85cebc28b923737a6362f139e30f7215d2a6ab2bfe7f41dc7f1bf895bbc7765f5ad2af50064f119f0175b57376be48da1506560fb8ef5b973ec534def292
+  checksum: 10/97079e4e0b8e2a1289c3fcce1ff354de7ccc0491dcb5408a2d09094782180378377bc3d9ed35c53dfa1136616a2d43db07bc1a68aca10e405574e3d37cc4e2a6
   languageName: node
   linkType: hard
 
@@ -7985,27 +7985,27 @@ __metadata:
   languageName: node
   linkType: hard
 
-"motion-dom@npm:15.0.3":
-  version: 15.0.3
-  resolution: "motion-dom@npm:15.0.3"
+"motion-dom@npm:15.1.0":
+  version: 15.1.0
+  resolution: "motion-dom@npm:15.1.0"
   dependencies:
-    motion-utils: "npm:15.0.0"
-  checksum: 10/53b65459caf96cb1088b01dd0eea1b14e7cfb42321812a5cbb4642b5630840ec1158c048ce8637c99ad57042be13f08e3cf93c4e6d25f2fe79138409c8e50574
+    motion-utils: "npm:15.0.4"
+  checksum: 10/6f2dfdeac8607b57897536c134dbbebe16435ee60adfcda9b3ee215bda67535cad517a90cda8a31b310732f5e85314ec0a0bfefad716ba2b24f2a9a16d5f1ae3
   languageName: node
   linkType: hard
 
-"motion-utils@npm:15.0.0":
-  version: 15.0.0
-  resolution: "motion-utils@npm:15.0.0"
-  checksum: 10/37039571c89a74a3108224cbb9e778ded806c0f6a862b54bb6698565be4cb044633e8456796339281927b9898b33c2d5b7c350e830f4a92534232a170177a6a2
+"motion-utils@npm:15.0.4":
+  version: 15.0.4
+  resolution: "motion-utils@npm:15.0.4"
+  checksum: 10/79375f4edbfcca9b7dd4c001357bd26c81b21cc1be6cbc793c5bc58e19ee262c14dafdf47212d6611f74f2a35b218b9ca3e33dcf8eaea2fd7511e7ec46805e2e
   languageName: node
   linkType: hard
 
-"motion@npm:^15.0.3":
-  version: 15.0.3
-  resolution: "motion@npm:15.0.3"
+"motion@npm:^15.1.0":
+  version: 15.1.0
+  resolution: "motion@npm:15.1.0"
   dependencies:
-    framer-motion: "npm:15.0.3"
+    framer-motion: "npm:15.1.0"
   peerDependencies:
     react: ^18.0.0 || ^19.0.0
     react-dom: ^18.0.0 || ^19.0.0
@@ -8017,7 +8017,7 @@ __metadata:
       optional: true
     remix:
       optional: true
-  checksum: 10/166f158187a8fa2f0cf5b5e2e7f5b7e62c7a19b7bcc5fd370bb7eb62f7e0a34d913538cfadc6dd7461278ac943a5d85950c8c2b047ca43d6856d0486b95aa335
+  checksum: 10/78bac2ba7e20c8a30e1e4daabd1905e4714433c8aecf05b2dde0e9c69b21a9ab8d82e2ccc3a3af4134784280ffedf46db9ea717b660845da4ab95c05aa923429
   languageName: node
   linkType: hard
 
